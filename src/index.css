@@ -1,0 +1,14 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:#EEF1EC;--card:#fff;--ink:#14231F;--mute:#5B6B65;--line:#D6DDD3;--acc:#0F6B5C;--onacc:#fff;--warn:#B9770E;--bad:#B3402F;--hero:#14231F;--heroink:#EAF2EE}
+.dark{--bg:#0E1513;--card:#161F1C;--ink:#E6EEEA;--mute:#93A39C;--line:#27332F;--acc:#4FC3AA;--onacc:#0E1513;--warn:#E0A33B;--bad:#E27A67;--hero:#1C2A26}
+html,body{overflow-x:hidden}
+body{font-family:'Public Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3,.num{font-family:'Bricolage Grotesque','Public Sans',sans-serif;font-variant-numeric:tabular-nums}
+@layer components{
+.card{@apply bg-card border border-line rounded-lg}
+.btn{@apply inline-flex items-center justify-center gap-1.5 px-3 py-2 min-h-[40px] text-sm rounded-md border border-line bg-card hover:bg-bg}
+.btn-p{@apply bg-acc text-onacc border-acc hover:opacity-90}
+.inp{@apply w-full mt-1 px-3 py-2 min-h-[40px] rounded-md border border-line bg-card text-ink text-sm outline-none focus:ring-2 focus:ring-acc}
+.th{@apply text-left font-medium text-mute px-3 py-2 whitespace-nowrap}
+.td{@apply px-3 py-2 border-t border-line whitespace-nowrap}
+.chip{@apply inline-block px-2 py-0.5 rounded text-xs font-medium border}}
