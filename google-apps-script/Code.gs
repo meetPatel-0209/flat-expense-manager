@@ -112,9 +112,9 @@ function write_(op, entity, rec) {
 
 /** Optional: run once from the editor to add sample rows. Only fills sheets that have no data rows; never overwrites. */
 function seedSampleData() {
-  const names = ['Aarav','Vivaan','Rohan','Kabir','Ishaan','Arjun','Dev','Neel','Karan','Yash','Rahul'];
+  const names = ['Meet','Utsav','Chirag','Kittu','Vivek','Dipesh','Rushang','Sidharth','Harsh','Darshan','Shyam'];
   const empty = k => sh_(k).getLastRow() < 2;
-  if (empty('members')) names.forEach((n, i) => sh_('members').appendRow(['m' + (i + 1), n, 6500, '2025-01-01', '', true]));
+  if (empty('members')) names.forEach((n, i) => sh_('members').appendRow(['m' + (i + 1), n, 6500, '2026-12-01', '', true]));
   if (empty('settings')) [['monthly_rent', 6500], ['opening_balance', 0], ['public_dashboard_enabled', 'TRUE']].forEach(r => sh_('settings').appendRow(r));
   sh_('payments'); sh_('expenses');
 }
